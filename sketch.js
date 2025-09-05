@@ -43,7 +43,6 @@ function draw() {
     pop();
   }
 
-    // ---------------- Layer 3: Orange petals (was pink) ----------------
  // ---------------- Layer 3: Orange petals (was pink) ----------------
   fill("#FF7F00"); // orange
   for (let i = 0; i < 32; i++) {
@@ -69,3 +68,4 @@ function draw() {
   textAlign(CENTER, CENTER);
   text("🌸 Happy Onam 🌸", width / 2, height - 40);
 }
+
